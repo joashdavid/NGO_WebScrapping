@@ -1,0 +1,80 @@
+{
+  "id": 1,
+  "darpanId": "DL/2020/0256789",
+  "name": "Helping Hands Foundation",
+  "normalizedName": "helping hands foundation",
+  "serialNumber": "SN-001245",
+  "registrationNumber": "REG-DEL-2019-45678",
+  "registrationType": "Trust",
+  "registrationRaw": "Registered as Public Charitable Trust",
+  "email": "contact@helpinghands.org",
+  "phone": "01123456789",
+  "mobile": "9876543210",
+  "website": "https://www.helpinghands.org",
+  "summaryAddress": "Sector 12, Dwarka, New Delhi",
+  "address": "Plot 21, Sector 12, Dwarka, New Delhi",
+  "district": "New Delhi",
+  "state": "Delhi",
+  "pincode": "110075",
+
+  "darpanRegistrationDate": "2020-05-12",
+  "registeredWith": "Registrar of Trusts",
+  "typeOfNPO": "Non-Profit",
+  "actName": "Indian Trusts Act, 1882",
+  "cityOfRegistration": "New Delhi",
+  "stateOfRegistration": "Delhi",
+  "dateOfRegistration": "2019-11-20",
+  "registrationDate": "2019-11-20",
+
+  "summarySectors": ["Health", "Education"],
+  "primarySectors": ["Health"],
+  "secondarySectors": ["Education", "Women Empowerment"],
+
+  "operationalStates": "Delhi, Haryana",
+  "operationalDistrict": "New Delhi, Gurgaon",
+
+  "officeBearers": [
+    {
+      "name": "Ravi Kumar",
+      "designation": "President",
+      "phone": "9876501234"
+    },
+    {
+      "name": "Anita Sharma",
+      "designation": "Secretary",
+      "phone": "9876505678"
+    }
+  ],
+
+  "latitude": 28.5921400,
+  "longitude": 77.0460500,
+  "geocodingStatus": "COMPLETED",
+  "geocodedPincode": "110075",
+  "exactGeocodeMatch": true,
+  "accuracyLevel": "ROOFTOP",
+
+  "sourceUrl": "https://ngodarpan.gov.in/index.php/home/ngo",
+  "scrapedAt": "2025-01-10T10:45:30Z",
+  "hash": "9f86d081884c7d659a2feaa0c55ad015",
+  "raw": {
+    "source": "NGO Darpan",
+    "htmlVersion": "v3"
+  },
+  "rawScrapedDetails": {
+    "pageSnapshot": "html content here"
+  },
+
+  "createdAt": "2025-01-10T10:45:30Z",
+  "updatedAt": "2025-01-10T10:45:30Z",
+
+  "sectors": [
+    {
+      "sectorCode": "HLT",
+      "sectorName": "Health"
+    },
+    {
+      "sectorCode": "EDU",
+      "sectorName": "Education"
+    }
+  ]
+}
